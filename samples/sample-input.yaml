@@ -1,0 +1,121 @@
+# 【示例 / EXAMPLE】结构化输入 — 全部为虚构占位，勿当真实项目使用
+# 一线城市选址简报示例。生成命令见 README。空字段 →「待填写」。
+
+meta:
+  project_name: 示例-河西示例轴地铁上盖旁点
+  city_district: 【虚构】示例一线城 · 河西示例商务轴
+  address_or_coords: 【占位】示例大道与示例支路交叉口东南侧，临示例地铁站 C 口
+  property_type: 租赁既有商业楼层拟商改酒（示例）
+  visit_date: '2026-03-01'
+  author: 示例撰写人
+  version: v0-示例
+  conclusion: 建议观望
+summary:
+  one_liner: 地铁接驳与商务客源叙事成立，但同档品牌密度高、租约与改造硬伤未核实，不宜本轮立项。
+  key_assumptions:
+  - 租约年限与用途变更路径可落地
+  - 未来 24 个月半径内无大型同档新开（待核实）
+  - 工作日协议客源可支撑平日出租（假设）
+  top_risks:
+  - 改造消防/层高不达标
+  - 租金与品牌标准冲突
+  - 在建换牌项目冲击（传闻未证实）
+  lifecycle_note: 投侧故事可讲，建/融阻塞未闭环，退路径未被业主回应。
+  next_steps:
+  - 索取租约与结构图纸要点
+  - 核实竞品客房规模
+  - 对照候选品牌地铁与停车硬条款
+market_location:
+  city_role: 【虚构】一线城市；片区为河西示例商务轴（定性·示例）
+  district_role: 办公集聚 + 少量零售
+  demand_drivers:
+  - 工作日商务短住（假设）
+  - 会展周溢价（假设）
+  - 周末城市休闲（假设）
+  site_logic: 步行至虚构示例地铁站 C 口约 3 分钟；周边 500m 甲级办公与底商（现场定性·示例）
+  season_notes: 工作日强、会展周脉冲；无百分比
+  module_conclusion: 地铁+商务轴叙事成立，成败在租约、改造与错位产品。
+competition:
+  radius: 步行约 1km + 地铁 1 站（示例）
+  competitors:
+  - name: 【虚构】示例国际 A
+    tier: 中高档
+    distance: 400m
+    rooms: 待核实
+    notes: 大堂忙；非真实酒店
+  - name: 【虚构】示例精选 B
+    tier: 中端
+    distance: 地铁 1 站
+    rooms: 待核实
+    notes: 临街面窄；非真实酒店
+  pipeline: 【虚构】示例支路东侧换牌改造（中介口述·未证实）
+  module_conclusion: 供给偏密，不能写短缺；推进须说清错位逻辑。
+traffic:
+  nodes:
+  - type: 地铁站
+    name: 【虚构】示例地铁站 C 口
+    access: 步行约 3 分钟（占位）
+  - type: 机场快线枢纽
+    name: 【虚构】示例机场快线
+    access: 地铁约 35 分钟（占位）
+  - type: 高铁站
+    name: 【虚构】示例高铁站
+    access: 地铁约 25 分钟（占位）
+  arrival_notes: 早高峰出站人流明显；示例大道辅路晚高峰易堵（观察日示例）
+  pull_points: 两侧办公楼（工作日）；虚构会展中心（档期性）
+  module_conclusion: 地铁权重大；停车与卸货偏弱。
+demand_mix:
+  segments:
+  - rank: 1
+    name: 工作日商务短住
+    basis: 假设：办公轴 + 地铁
+  - rank: 2
+    name: 会展周溢出来客
+    basis: 假设：临近虚构会展
+  - rank: 3
+    name: 周末城市休闲/探亲
+    basis: 假设：轨道可达
+  channel_notes: 协议/TMC + OTA 为主（假设）
+  module_conclusion: 工作日商务 + 档期脉冲；宜短住高效。
+brand_fit:
+  target_tier: 中端或中端偏精选（示例）
+  candidates: 【占位】品牌线甲 / 品牌线乙
+  gaps: 规模未知；层高消防待核；停车预计不足；公区进深偏紧
+  module_conclusion: 可谈地铁商务短住产品，核实前不锁定单一品牌。
+feasibility:
+  choice: 建议观望
+  rationale: 故事完整度够做核实；租约、改造、竞品规模、换牌传闻未闭环。一线供给已密，闭环前立项偏早。
+  assumptions:
+  - 租约与用途变更可落地
+  - 无大型同档即将开业
+  - 工作日协议可托底（假设）
+  risks:
+  - 改造不可行
+  - 租金与标准冲突
+  - 换牌冲击
+  - 平日协议不足
+  lifecycle:
+    invest: 叙事可
+    finance: 租约未核
+    build: 层高消防未知
+    operate: 渠道假设未访谈
+    exit: 业主未回应到期路径
+open_questions:
+- id: Q1
+  question: 租约年限、租金调整与是否允许酒店用途
+  module: 01/06
+- id: Q2
+  question: 层高、消防、排污是否满足商改酒
+  module: 05/06
+- id: Q3
+  question: 竞品客房数与开业年份
+  module: '02'
+- id: Q4
+  question: 传闻换牌是否真实及档次
+  module: '02'
+- id: Q5
+  question: 候选品牌地铁步行与停车硬性下限
+  module: '05'
+- id: Q6
+  question: 工作日协议客户意向
+  module: '04'
